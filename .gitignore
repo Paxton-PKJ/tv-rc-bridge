@@ -1,0 +1,17 @@
+# Local config with personal LAN IP
+config.json
+
+# Compiled ARM binary
+tv/tv_rc_bridge
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
